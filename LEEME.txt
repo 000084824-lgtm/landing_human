@@ -1,0 +1,8 @@
+Abre index.html en el navegador o con Live Server en VS Code. Los archivos CSS y JS deben permanecer junto al HTML.
+Agrega el video original como assets/video.mp4. Sustituye portada.svg por una portada autorizada si deseas (actualiza el atributo poster). Agrega clase.jpg, expresion.jpg, comunidad.jpg y estilo-1.jpg a estilo-6.jpg en assets. La composición gráfica provisional funciona sin fotos.
+El logotipo actual es una representación tipográfica, no el archivo oficial. Sustituir por el logo autorizado.
+En script.js configura officialWhatsApp con el número oficial internacional. El formulario prepara una solicitud, no almacena datos ni confirma reservas. Sin número se ofrece copiar y contactar por Instagram.
+Confirmar promoción, horarios, estilos y aviso de privacidad oficial antes de publicar. Los testimonios tienen reproductores verticales. Agrega los videos reales autorizados como assets/testimonio-1.mp4, assets/testimonio-2.mp4 y assets/testimonio-3.mp4. Los SVG son portadas provisionales.
+Para GitHub Pages, sube el contenido de esta carpeta al repositorio y activa Pages desde la rama principal.
+
+V7: agrega experiencia-1.jpg, experiencia-2.jpg y experiencia-3.jpg en assets para la galería. La cinta mantiene el degradado fijo de V5.

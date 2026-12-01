@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>HUMAN — Dance Academy</title>
+    <link rel="stylesheet" href="style.css?v=11">
+    <script defer src="script.js?v=11"></script>
+</head>
+
+<body>
+    <div id="progress"></div>
+    <header><a class="brand" href="#inicio">
+    <img src="img/logoh.png" alt="HUMAN Dance Academy">
+</a>
+        <div class="location">
+    <a href="https://maps.app.goo.gl/7G1PbjM5XWyTYNJaA" target="_blank" rel="noopener noreferrer">
+        Cuernavaca, MX
+    </a>
+</div>
+        
+        <button id="menuBtn" aria-expanded="false">Menú
+            <span>＋</span></button>
+    </header>
+    <nav id="menu" hidden><button id="closeMenu">Cerrar ×</button><a href="#inicio">Inicio</a><a href="#clases">Clases &
+            estilos</a><a href="#experiencia">Inside HUMAN</a><a href="#testimonios">Testimonios</a><a
+            href="#oferta">Clase muestra</a><a href="#registro">Registro</a></nav>
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="eyebrow"><span>Centro de Creación Artística</span><span>EST. / CUERNAVACA</span></div>
+            <h1><span class="hero-line"><span>Movimiento,</span></span><span class="hero-line second"><em>calidad y
+                        esencia.</em></span></h1>
+            <div class="film-wrap">
+                <div class="film"><video id="film" controls playsinline preload="metadata" poster="assets/portada.svg">
+                        <source src="assets/portada.mp4" type="video/mp4">
+                    </video><span class="film-label">HUMAN / FILM</span>
+                    <p id="videoNote">Video de campaña pendiente de incorporar.</p>
+                </div>
+                <aside class="film-side"><span>THE EXPERIENCE</span><strong>Haz del baile<br>parte de
+                        ti.</strong><a href="#clases">Descubre los estilos</a></aside>
+            </div>
+            <div class="hero-bottom">
+                <p>Haz del baile parte de ti. Más que aprender a bailar, vivir la experiencia. Descubre un espacio para
+                    expresarte, aprender y conectar.</p><a class="cta" href="#registro">Quiero mi clase muestra
+                    <span>↗</span></a>
+            </div>
+        </section>
+        <div class="ticker" aria-hidden="true">
+            <div><span>HUMAN / MOVIMIENTO / CALIDAD / ESENCIA / HUMAN / MOVIMIENTO / CALIDAD / ESENCIA /
+                </span><span>HUMAN / MOVIMIENTO / CALIDAD / ESENCIA / HUMAN / MOVIMIENTO / CALIDAD / ESENCIA / </span>
+            </div>
+        </div>
+        <section class="intro light reveal">
+            <div class="eyebrow">Tu punto de partida</div>
+            <div class="split">
+                <div class="intro-title"><span class="big-index" aria-hidden="true">01</span>
+                    <h2>No tienes que llegar <em>sabiéndolo todo.</em></h2>
+                </div>
+                <div>
+                    <p>Tal vez te da pena llegar sin conocer a nadie, no sabes qué clase elegir o sientes que te falta
+                        práctica. También se viene a aprender.</p>
+                    <p>En HUMAN puedes desarrollar tu técnica, ganar confianza y encontrar personas que comparten tu
+                        interés por el baile.</p><a class="under" href="#clases">Explorar las clases</a>
+                </div>
+            </div>
+        </section>
+        <section id="clases" class="reveal">
+            <div class="eyebrow">Clases regulares</div>
+            <h2>Clases <em>& estilos.</em></h2>
+            <div class="explorer">
+                <div id="styles" role="group" aria-label="Estilos de baile"></div>
+                <div class="style-panel">
+                    <div id="styleArt" class="style-art"><span id="styleNumber">01</span><strong
+                            id="styleWord">HIP<br>HOP</strong></div>
+                    <div class="style-info">
+                        <h3 id="styleTitle"></h3>
+                        <p id="styleDesc"></p><a id="styleReserve" class="under" href="#registro">Probar esta clase</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="experiencia" class="light reveal">
+            <div class="eyebrow">La experiencia</div>
+            <div class="section-orbit" aria-hidden="true"></div>
+            <h2>Somos<em>HUMAN.</em></h2>
+            <p class="lead">Entre ensayos, música y risas, cada clase es una oportunidad para moverte con más confianza.
+            </p>
+            <div class="gallery" tabindex="0" aria-label="Galería de experiencia">
+                <article>
+                    <div class="photo p1"><span>01</span></div>
+                    <h3>Aprendizaje</h3>
+                    <p>Desarrolla tu técnica y musicalidad.</p>
+                </article>
+                <article>
+                    <div class="photo p2"><span>02</span></div>
+                    <h3>Expresión</h3>
+                    <p>Encuentra tu propia forma de bailar.</p>
+                </article>
+                <article>
+                    <div class="photo p3"><span>03</span></div>
+                    <h3>Comunidad</h3>
+                    <p>Comparte el movimiento con otros.</p>
+                </article>
+            </div>
+            <div class="gallery-controls"><button id="prev" aria-label="Anterior">←</button><button id="next"
+                    aria-label="Siguiente">→</button></div><small class="muted"></small>
+        </section>
+        <section id="testimonios" class="reveal">
+            <div class="eyebrow">Nuestra comunidad</div>
+            <h2>Cada persona<em> una historia</em></h2>
+            <div class="testimonial-grid">
+                <article class="testimonial" style="--tone:#bda1ff">
+                    <div class="portrait"><video controls playsinline preload="metadata"
+                            poster="assets/testimonio-1.jpeg" aria-label="Testimonio 1">
+                            <source src="assets/testimonio-1.mp4" type="video/mp4">
+                        </video><span class="video-pending"></span></div>
+                    <div class="testimonial-caption"><span>HUMAN STORIES</span>
+                        <h3>Mi primera clase</h3>
+                    </div>
+                </article>
+                <article class="testimonial" style="--tone:#83c8ff">
+                    <div class="portrait"><video controls playsinline preload="metadata"
+                            poster="assets/testimonio-2.jpeg" aria-label="Testimonio 2">
+                            <source src="assets/testimonio-2.mp4" type="video/mp4">
+                        </video><span class="video-pending"></span></div>
+                    <div class="testimonial-caption"><span>HUMAN STORIES</span>
+                        <h3>Descubrir nuevos estilos</h3>
+                    </div>
+                </article>
+                <article class="testimonial" style="--tone:#ff9fba">
+                    <div class="portrait"><video controls playsinline preload="metadata"
+                            poster="assets/testimonio-3.jpeg" aria-label="Testimonio 3">
+                            <source src="assets/testimonio-3.mp4" type="video/mp4">
+                        </video><span class="video-pending"></span></div>
+                    <div class="testimonial-caption"><span>HUMAN STORIES</span>
+                        <h3>Seguir creciendo</h3>
+                    </div>
+                </article>
+            </div>
+            <p class="testimonial-note"></p><a class="under"
+                href="https://www.instagram.com/humandnc/" target="_blank" rel="noopener">Conoce HUMAN en Instagram
+                ↗</a>
+        </section>
+        <section id="oferta" class="light offer reveal">
+            <div class="eyebrow">Nuevos alumnos</div>
+            <div class="split">
+                <div>
+                    <h2>Tu primera clase,<br><em>por nuestra cuenta.</em></h2>
+                    <p>Elige un estilo y solicita tu clase muestra gratuita.</p><a class="cta dark"
+                        href="#registro">Solicitar clase muestra </a>
+                </div>
+                <div class="discount"><strong>−20<span>%</span></strong>
+                    <p>En tu primera mensualidad si te inscribes dentro de las 48 horas posteriores a tu clase muestra.
+                    </p><small>Propuesta académica pendiente de autorización. Para nuevos alumnos, no acumulable y
+                        sujeta a disponibilidad por grupo.</small>
+                </div>
+            </div>
+        </section>
+        <section id="registro" class="reveal">
+            <div class="eyebrow">Reserva</div>
+            <div class="split">
+                <div>
+                    <h2>Reserva <em>tu clase.</em></h2>
+                    <p>Cuéntanos qué te interesa y prepara tu solicitud para consultar horarios y disponibilidad.</p>
+                </div>
+                <form id="form"><label>Nombre<input name="nombre" required autocomplete="name"></label>
+                    <div class="fields"><label>Edad<input name="edad" type="number" min="1" max="99"
+                                required></label><label>WhatsApp<input name="telefono" type="tel" inputmode="numeric"
+                                pattern="[0-9]{10}" placeholder="10 dígitos" required></label></div>
+                    <p id="minor" hidden>Si eres menor de edad, utiliza el contacto de tu madre, padre o tutor y
+                        solicita su autorización.</p><label>Estilo de interés<select name="estilo" id="styleSelect"
+                            required>
+                            <option value="">Selecciona un estilo</option>
+                        </select></label><label>Experiencia<select name="experiencia">
+                            <option>Nunca he tomado clases</option>
+                            <option>Tengo algo de experiencia</option>
+                            <option>Quiero seguir mejorando</option>
+                        </select></label><label>Disponibilidad<select name="disponibilidad">
+                            <option>Entre semana</option>
+                            <option>Fines de semana</option>
+                            <option>Cualquiera</option>
+                        </select></label><label class="check"><input type="checkbox" required> Acepto preparar una
+                        solicitud con mis datos para contactar a HUMAN.</label><button type="button" class="under"
+                        id="privacyBtn">Información de privacidad</button><button class="cta" type="submit">Preparar mi
+                        solicitud</button>
+                    <div id="result" hidden aria-live="polite">
+                        <p>Tu solicitud está preparada. Todavía no se ha enviado ni confirmado una reserva.</p><button
+                            type="button" id="copy">Copiar solicitud</button><a id="wa" hidden target="_blank"
+                            rel="noopener">Enviar por WhatsApp ↗</a><a href="https://www.instagram.com/humandnc/"
+                            target="_blank" rel="noopener">Contactar por Instagram</a>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-brand">HUMAN</div>
+        <div class="eyebrow"><span>Movimiento. Calidad. Esencia.</span><a
+                href="https://www.instagram.com/humandnc/">Instagram</a><a href="#inicio">Volver arriba</a></div>
+        <small>HUMAN Dance Academy · Cuernavaca, Morelos</small>
+    </footer><a id="sticky" class="cta" href="#registro">Clase muestra</a>
+    <dialog id="privacy">
+        <h2>Privacidad</h2>
+        <button id="closePrivacy">Cerrar
+            ×</button>
+    </dialog>
+</body>
+
+</html>
